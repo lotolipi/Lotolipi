@@ -6,7 +6,7 @@
 
 I'm Shilpi Mishra, a designer working across enterprise experiences, connected workflows, design systems and data-intensive interfaces. This space documents my independent product explorations, from problem framing to functional prototypes and verification.
 
-[Portfolio](https://www.lotolipi.space) · [Résumé](https://www.lotolipi.space/resume)
+[Portfolio](https://www.lotolipi.space) · [Résumé](https://www.lotolipi.space/resume) · [LinkedIn](https://www.linkedin.com/in/shilpiimishra/)
 
 ## Selected work
 
@@ -41,6 +41,8 @@ An independent decision-support prototype for comparing evidence, reconciling co
 - Documented prototype browser and financial sensitivity checks
 
 **Status:** Independent prototype · Synthetic data · Private source repository
+
+Recorded Sprint 08 checks (24 November 2026) report integrated decision journeys at 360px and 1440px, including source inspection, financial preview and saved rationale after reload. These are historical prototype test records, not fresh independent validation.
 
 ![Lotolipi portfolio disciplines](assets/portfolio-cover.svg)
 
@@ -88,4 +90,4 @@ Independent projects may use fictional scenarios, synthetic datasets and prototy
 
 **Good design makes complexity understandable. Better design makes it actionable.**
 
-[Portfolio](https://www.lotolipi.space) · [Professional résumé](https://www.lotolipi.space/resume)
+[Portfolio](https://www.lotolipi.space) · [Professional résumé](https://www.lotolipi.space/resume) · [LinkedIn](https://www.linkedin.com/in/shilpiimishra/)
